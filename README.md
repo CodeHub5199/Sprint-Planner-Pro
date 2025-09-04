@@ -2,9 +2,11 @@
 Sprint Planner Pro: Streamlit-powered agile sprint management tool. Simplifies planning, tracking, and analytics with SQLite. AI assistant enables natural language queries for tasks, capacity, and insights, boosting team collaboration.
 
 **Overview**
+
 Sprint Planner Pro is an intuitive, web-based application built with Streamlit for managing agile sprints in software development teams. Designed to streamline workflow, enhance collaboration, and provide actionable insights, this tool helps teams plan, track, and analyze their sprints efficiently. It integrates with SQLite for data persistence and includes an AI-powered assistant for natural language queries on sprint data.
 
 **Purpose**
+
 The primary goal of Sprint Planner Pro is to simplify agile project management by centralizing sprint-related activities. Whether you're a scrum master, product owner, or team member, it reduces administrative overhead, improves visibility into progress, and facilitates data-driven decisions. It's particularly useful for distributed teams working with tools like Azure DevOps, as it fetches work item details seamlessly.
 
 **Key Features**
