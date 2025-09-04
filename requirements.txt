@@ -1,0 +1,8 @@
+streamlit
+pandas
+sqlite3
+langchain
+langchain-groq
+sqlalchemy
+base64
+requests
